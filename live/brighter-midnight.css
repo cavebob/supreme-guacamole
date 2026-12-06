@@ -6998,18 +6998,29 @@ color: var(--background0);
 -o-transition: all 0.25s ease;
 transition:all 0.25s ease;
 }
-body > .main > tbody > tr > td.bottom > h1.center ~ br + table:last-of-type:not(table#tags, table.main) > tbody > tr > td > table > tbody > tr:last-child > td[width="200"] {
-  display: block;
-  transform: scale(0.8);
-  -moz-transition: all 0.25s ease; 
-  -webkit-transition: all 0.25s ease; 
-  -o-transition: all 0.25s ease;
-  transition:all 0.25s ease;
+.bottom > table:has(td[width="200"][height="200"]){
+  & > tbody, >tbody>tr{
+    display:flex!important;
+    flex-flow:row wrap;
+    justify-content:center;
+    gap:1rem;
+    &:last-child{
+      flex:100%;
+    }
+    & > td{
+      width:241px;
+      & a{
+        display:inline-block;
+        width:100%;
+        height:100%;
+        & img{
+          scale:0.8;
+          transition:scale 0.25s ease;
+        }
+        &:hover img{
+          scale:1;
+        }
+      }
+    }
+  }
 }
-body > .main > tbody > tr > td.bottom > h1.center ~ br + table:last-of-type:not(table#tags, table.main) > tbody > tr > td > table > tbody:hover > tr:last-child > td[width="200"] {
-  transform: scale(0.9);
-  -moz-transition: all 0.25s ease; 
-  -webkit-transition: all 0.25s ease; 
-  -o-transition: all 0.25s ease;
-  transition:all 0.25s ease;
-} 
