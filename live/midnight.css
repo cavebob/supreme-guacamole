@@ -121,7 +121,7 @@ select:focus {
 #details>tbody:first-child>tr:first-child>td>a[id^=rss]:hover,
 #showmore b:hover,
 #sitesearchsubmit.searchicon:hover,
-#torrent-list td>a[href^="https://hdbits.org/film/info"]:hover,
+#torrent-list td>a[href*="/film/info"]:hover,
 a.js-bookmarkadd:hover,
 a.js-bookmarkdel:hover,
 a.js-download:hover,
