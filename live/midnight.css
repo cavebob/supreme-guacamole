@@ -6557,16 +6557,7 @@ div[align=center] .message td.rowhead {
   display: none;
   padding: 0
 }
-.embedded>font[size="+3"]+h2+table table[width="725"]>tbody>tr:first-child,
-.embedded>font[size="+3"]+h2+table table[width="725"]>tbody>tr:nth-child(10),
-.embedded>font[size="+3"]+h2+table table[width="725"]>tbody>tr:nth-child(12),
-.embedded>font[size="+3"]+h2+table table[width="725"]>tbody>tr:nth-child(15),
-.embedded>font[size="+3"]+h2+table table[width="725"]>tbody>tr:nth-child(16),
-.embedded>font[size="+3"]+h2+table table[width="725"]>tbody>tr:nth-child(18),
-.embedded>font[size="+3"]+h2+table table[width="725"]>tbody>tr:nth-child(3),
-.embedded>font[size="+3"]+h2+table table[width="725"]>tbody>tr:nth-child(5),
-.embedded>font[size="+3"]+h2+table table[width="725"]>tbody>tr:nth-child(7),
-.embedded>font[size="+3"]+h2+table table[width="725"]>tbody>tr:nth-child(9) {
+.embedded>font[size="+3"]+h2+table table[width="725"]>tbody>tr:first-child {
   display: none
 }
 .embedded>font[size="+3"]+h2+table table[width="725"]>tbody {
@@ -6602,7 +6593,7 @@ div[align=center] .message td.rowhead {
   font-weight: 700
 }
 .embedded>font[size="+3"]+h2+table table[width="725"]>tbody>tr:nth-child(11),
-.embedded>font[size="+3"]+h2+table table[width="725"]>tbody>tr:nth-child(17),
+.embedded>font[size="+3"]+h2+table table[width="725"]>tbody>tr:nth-child(16),
 .embedded>font[size="+3"]+h2+table table[width="725"]>tbody>tr:nth-child(2),
 .embedded>font[size="+3"]+h2+table table[width="725"]>tbody>tr:nth-child(6) {
   font-weight: 700;
@@ -6611,6 +6602,20 @@ div[align=center] .message td.rowhead {
   width: 100%;
   margin-top: 1rem;
   display: flex
+}
+.embedded>font[size="+3"]+h2+table table[width="725"]>tbody>tr:nth-child(2) {
+  margin-top: 0;
+}
+font[size="+3"]:has([href$="/support/contactstaff"]) + h2 + table table[width="725"]{
+  & tr:has(.embedded:empty, .embedded > hr){
+    display:none;
+  }
+  & tr[height="15"]{
+    height:auto;
+  }
+  & tr:first-child{
+    line-height:0;
+  }
 }
 img[alt=Offline] {
   display: block;
