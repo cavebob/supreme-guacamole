@@ -6490,9 +6490,9 @@ td:nth-child(2).browse_td_name_cell .browse_imdb_poster {
 .donated_wrapper .donated_rectangle .donated_filled {
   height: 100%;
   box-sizing: border-box;
-  border-radius: .9rem .8rem .8rem .9rem;
+  border-radius: 1rem;
   animation: .5s ease-out 0s 1 slideInFromLeft;
-  transform: scaleX(.8) translateX(-1rem);
+  transform: scaleX(.8);
   display: flex
 }
 .donated_wrapper .donated_rectangle.donated_color15 .donated_filled {
