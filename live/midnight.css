@@ -6958,11 +6958,10 @@ body > .main > tbody > tr > td.bottom > h1.center ~ br + table:last-of-type:not(
 body > .main > tbody > tr > td.bottom > h1.center ~ br + table:last-of-type:not(table#tags, table.main) > tbody > tr > td > table > tbody {
   flex: 1 0 100%;
   min-width: min-content;
-  max-width: 22%;
+  max-width: 200px;
   display: flex;
   flex-flow: row wrap;
   justify-content: center;
-  align-content: center;
   box-sizing: border-box;
   border: 1px solid var(--inner-table-border-color);
   border-radius: var(--inner-table-border-radius);
