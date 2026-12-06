@@ -1495,6 +1495,7 @@ select[name=imdblt] {
   flex-grow: 1;
   min-width: 150px;
   align-content: center;
+  text-align: center;
   border: 1px solid var(--inner-table-border-color);
   border-radius: var(--main-border-radius) var(--main-border-radius) 0 0;
   background: var(--sidebar-header-color)
